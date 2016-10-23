@@ -16,9 +16,6 @@ For developers who want to:
 * Add the Admin Site (free Open Source Addon) to any application to let site administrators automatically create and manage content you create for their applications. Read more about [adding addons with the Addon Manager](http://wiki.kmacloud.net/index.php?title=Managing_Add-ons), and the [Admin site](http://wiki.kmacloud.net/index.php?title=Learning_Center).
 * Write Contensive remote methods that respond to REST request - [Add the Contensive NuGet package](https://www.nuget.org/packages/contensive.clib/) and reference the [online API](http://support.contensive.com/api/). Read more about how to [create an application REST remote method](http://wiki.kmacloud.net).
 
-
-Install the Nuget package Contensive.clib, then download the cluster manager command line program. For more details you have to wait for the Getting Started section.
-
 ### Where do I get it?
 
 To add current references to your Visual Studio project, use [NuGet](http://www.nuget.org/packages/Contensive.clib).
