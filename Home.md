@@ -10,6 +10,11 @@ This open source project and documentation was originally intended for our emplo
 
 There are two primary use cases, websites and online applications. Documentation is divided by these use cases, and by the audience; developers, designers, administrators, and website content managers.
 
+For developers who want to:
+* Create or manage a server that includes the Contensive Library.
+* Write Contensive addons to add functionality to any page of a Contensive Page Manager website
+* Write Contensive remote methods that respond to REST request
+
 Install the Nuget package Contensive.clib, then download the cluster manager command line program. For more details you have to wait for the Getting Started section.
 
 ### Where do I get it?
