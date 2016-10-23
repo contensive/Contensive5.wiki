@@ -11,7 +11,7 @@ This open source project and documentation was originally intended for our emplo
 There are two primary use cases, websites and online applications. Documentation is divided by these use cases, and by the audience; developers, designers, administrators, and website content managers.
 
 For developers who want to:
-* Create or manage a server that includes the Contensive Library.
+* Create or manage a server that includes the Contensive Library - [Download the Contensive installation execute](http://clib.io/downloads) and use the command line configuration tool to create and manager an application.
 * Write Contensive addons to add functionality to any page of a Contensive Page Manager website
 * Write Contensive remote methods that respond to REST request
 
