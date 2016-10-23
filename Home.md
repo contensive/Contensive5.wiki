@@ -2,11 +2,13 @@
 ## Welcome to the Contensive Library Wiki.
 ### What is the Contensive Library (clib)?
 
-The library provides a simple set of dotnet objects for authentication, state management and hardware abstraction. We have used it everyday in many project, letting us reuse a code base built on Windows, the dotnet languages and namespace and the Amazon AWS scalable services.
+The library provides a simple set of dotnet objects for authentication, state management and hardware abstraction. We have used it everyday in many project, reusing a code base built on Windows, the dotnet languages and namespace and the Amazon AWS scalable services.
 
 This open source project and documentation was originally intended for our employees, clients, partners and friends. We thank everyone for their contributions over the years and welcome this new step allowing everyone to benefit from and contribute to the work directly.
 
 ### How do I get started?
+
+There are two primary use cases, websites and online applications. Documentation is divided by these use cases, and by the audience; developers, designers, administrators, and website content managers.
 
 Install the Nuget package Contensive.clib, then download the cluster manager command line program. For more details you have to wait for the Getting Started section.
 
