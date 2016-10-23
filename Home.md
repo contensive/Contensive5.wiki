@@ -13,7 +13,7 @@ There are two primary use cases, websites and online applications. Documentation
 For developers who want to:
 * Create or manage a server that includes the Contensive Library - [Download the Contensive installation execute](http://clib.io/downloads) and use the command line configuration tool to create and manager an application.
 * Add forms and dynamic functionality to websites based on the Contensive Library using Visual Studio - [Add the Contensive NuGet package](https://www.nuget.org/packages/contensive.clib/) and reference the [online API](http://support.contensive.com/api/). Read more about how to [create an addon](http://wiki.kmacloud.net).
-* Add the Admin Site (free Open Source Addon) to any application to let site administrators automatically create and manage content you create for their applications.
+* Add the Admin Site (free Open Source Addon) to any application to let site administrators automatically create and manage content you create for their applications. Read more about [adding addons with the Addon Manager](http://wiki.kmacloud.net/index.php?title=Managing_Add-ons), and the [Admin site](http://wiki.kmacloud.net/index.php?title=Learning_Center).
 * Write Contensive remote methods that respond to REST request - [Add the Contensive NuGet package](https://www.nuget.org/packages/contensive.clib/) and reference the [online API](http://support.contensive.com/api/). Read more about how to [create an application REST remote method](http://wiki.kmacloud.net).
 
 
