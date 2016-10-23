@@ -12,7 +12,7 @@ There are two primary use cases, websites and online applications. Documentation
 
 For developers who want to:
 * Create or manage a server that includes the Contensive Library - [Download the Contensive installation execute](http://clib.io/downloads) and use the command line configuration tool to create and manager an application.
-* Write Contensive addons to add functionality to any page of a Contensive Page Manager website
+* Add forms and dynamic functionality to websites based on the Contensive Library using a Visual Studio - [Add the Contensive NuGet package](https://www.nuget.org/packages/contensive.clib/) and reference the [online API](http://support.contensive.com/api/)
 * Write Contensive remote methods that respond to REST request
 
 Install the Nuget package Contensive.clib, then download the cluster manager command line program. For more details you have to wait for the Getting Started section.
