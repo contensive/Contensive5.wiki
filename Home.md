@@ -8,7 +8,7 @@ This open source project and documentation was originally intended for our emplo
 
 ### How do I get started?
 
-There are two primary use cases, websites and online applications. Documentation is divided by these use cases, and by the audience; developers, designers, and content administrators.
+There are two primary use cases, websites and online applications. Documentation is divided by these use cases, and by the audience: developers, designers, and content administrators.
 
 For developers who want to:
 * Create or manage a server that includes the Contensive Library - [Download the Contensive installation execute](http://clib.io/downloads) and use the command line configuration tool to create and manager an application.
