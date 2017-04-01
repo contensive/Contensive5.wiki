@@ -11,7 +11,7 @@ This open source project and documentation was originally intended for our emplo
 There are two primary use cases, websites and online applications. Documentation is divided by these use cases, and by the audience: developers, designers, and content administrators.
 
 For developers who want to:
-  * Create a new development site on a development workstation. [Read Getting Started](http://clib.io/downloads)
+  * Create a new development site on a development workstation. [Read Getting Started, Developers](https://github.com/contensive/Contensive50/wiki/Getting-Started,-Developers)
   * Create or manage a server that includes the Contensive Library 5.0 - [Download the Contensive installation execute](http://clib.io/downloads) and use the command line configuration tool to create and manager an application.
   * Create or manage a server that includes the Contensive Library 4.1 - [Download the Contensive installation execute](http://clib.io/downloads), run the installation and following the [4.1 Server Installation instructions](http://wiki.kmacloud.net).
   * Add forms and dynamic functionality to websites based on the Contensive Library using Visual Studio - [Add the Contensive NuGet package](https://www.nuget.org/packages/contensive.clib/) and reference the [online API](http://support.contensive.com/api/). Read more about how to [create an addon](http://wiki.kmacloud.net).
