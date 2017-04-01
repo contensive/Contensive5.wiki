@@ -1,6 +1,6 @@
 ![Contensive](http://www.contensive.com/img/ContensiveLogo2-385x60.png)
 ## Configurations
-  * Single Server - One or more websites/applications on a single server. All resources are located on a single server.
+  * Single Server - One or more websites/applications on a single server. All resources are located on a single server. This is also a typical development environment.
   * Server Group - One or more websites/applications in a scale out configuration, using remote resources shared between the servers. 
 ## Resources used by Contensive
 You can use an existing application's resources, or create separate resources for the Contensive library. These are the resources is uses.
