@@ -3,6 +3,7 @@
 * Create service resources needed:
   * Endpoint and credentials for a Sql Server (AWS RDS)
   * Endpoint for AWS Elasticache instance
+  * If you are including a Content Delivery Network for static resources, you need an AWS S3 bucket
 * Create a Webserver
   * Create an EC2 Windows Server instance
   * Install the clib Contensive Command Line application
