@@ -14,8 +14,8 @@ For developers who want to:
   * Create a new development site on a development workstation. [Read Getting Started, Developers](https://github.com/contensive/Contensive50/wiki/Getting-Started,-Developers)
   * Create or manage a server - [Download the Contensive installation execute](https://contensive.io/downloads) and use the command line configuration tool to create and manager an application.
   * Add forms and dynamic functionality to websites based on the Contensive Library using Visual Studio - [Add the Contensive NuGet package](https://www.nuget.org/packages?q=contensive&prerel=true&sortby=relevance) and reference the [online API](https://contensive.io/add-on-programming-interface-cpbaseclass). Read more about how to [create an addon](http://wiki.kmacloud.net).
-  * Add the Admin Site (free Open Source Addon) to any application to let site administrators automatically create and manage content you create for their applications. Read more about [adding addons with the Addon Manager](http://wiki.kmacloud.net/index.php?title=Managing_Add-ons), and the [Admin site](http://wiki.kmacloud.net/index.php?title=Learning_Center).
-  * Write Contensive remote methods that respond to REST request - [Add the Contensive NuGet package](https://www.nuget.org/packages/contensive.clib/) and reference the [online API](http://support.contensive.com/api/). Read more about how to [create an application REST remote method](http://wiki.kmacloud.net).
+  * Add the Admin Site (Open Source Addon) to any application to let site administrators create and manage content you create for their applications. Install add-ons collections from the command line (cc.exe), upload in the admin site with the addon manager, or download from a library of addons in the addon manager [adding addons with the Addon Manager](http://wiki.kmacloud.net/index.php?title=Managing_Add-ons).
+  * Write Contensive remote methods that respond to endpoints (remote api requests)
 
 ### Where do I get it?
 
