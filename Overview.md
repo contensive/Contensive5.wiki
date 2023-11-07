@@ -19,12 +19,8 @@ For developers who want to:
 
 ### Where do I get it?
 
-To add current references to your Visual Studio project, use [NuGet](http://www.nuget.org/packages/Contensive.clib).
+To add current references to your Visual Studio project, use Contensive.DbBaseClass [NuGet](https://www.nuget.org/packages?q=contensive&prerel=true&sortby=relevance).
 
-The command line server manager tool and supporting utilities are available on [clib.io/downloads](http://clib.io/downloads).
+The command line server manager tool and supporting utilities are available on [clib.io/downloads](https://contensive.io/downloads).
 
-The sourcecode is available [here](https://github.com/contensive/Contensive50).
-
-### How can I get help?
-
-Start with the [Github issue log](https://github.com/contensive/Contensive50/issues). 
+The sourcecode is available [here](https://github.com/contensive/Contensive5).
