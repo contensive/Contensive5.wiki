@@ -1,6 +1,6 @@
 ![Contensive](http://www.contensive.com/img/ContensiveLogo2-385x60.png)
 ## Contensive Library Wiki.
-### What is the Contensive Library?
+### What is the Library?
 
 The library provides a simple set of dotnet objects for authentication, state management and hardware abstraction. We have used it everyday in many project, reusing a code base built on Windows, the dotnet languages and namespace and the Amazon AWS scalable services.
 
