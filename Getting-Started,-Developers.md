@@ -23,4 +23,3 @@ You can use an existing application's resources, or create separate resources fo
 * Setup task scheduler and task running
   * clib -taskscheduler on
   * clib -taskrunner on
-## Create a Server Group
